@@ -167,6 +167,17 @@ Become a Fullstack Developer capable of building AI-powered applications for rea
 | Portfolio-WebApp | Web portfolio cá nhân | React, Tailwind, Node.js | [Link](https://github.com/NGUYEN-HOANG-HUY/student-management-ai.git) |
 | AI Chatbot | Chatbot sử dụng NLP | Python, Flask, TensorFlow | [Link](#) |
 | E-Commerce App | App bán hàng online | React, Redux, Firebase | [Link](#) |
+| E-Commerce App | App bán hàng online | React, Redux, Firebase | [Link](#) |
+
+## 🚀 Featured Projects
+
+| Project | Description | Technologies | Demo |
+|---|---|---|---|
+| AI Chatbot | Chatbot sử dụng NLP để hiểu và phản hồi ngôn ngữ tự nhiên | Python, Flask, TensorFlow | [Link](#) |
+| E-Commerce App | Ứng dụng thương mại điện tử hỗ trợ mua sắm trực tuyến | React, Redux, Firebase | [Link](#) |
+| Smart Robotics System | Hệ thống robot thông minh có khả năng nhận diện môi trường, xử lý dữ liệu cảm biến và thực hiện nhiệm vụ tự động | Python, C++, ROS 2, ESP32, OpenCV | [Link](#) |
+| AI-Powered Educational Robot | Robot giáo dục tích hợp AI, hỗ trợ tương tác bằng giọng nói, nhận diện hình ảnh và cá nhân hóa hoạt động học tập | Python, LLM, Speech Recognition, Computer Vision, Raspberry Pi | [Link](#) |
+| HUMANCARE AI BED | Giường y tế thông minh hỗ trợ theo dõi tình trạng người bệnh, thu thập dữ liệu cảm biến và gửi cảnh báo cho người chăm sóc | Python, ESP32, IoT, AI, Sensors, MQTT, React | [Link](#) |
 
 <h2>📌 What I'm Working On</h2>
 <ul>
