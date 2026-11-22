@@ -167,7 +167,6 @@ Become a Fullstack Developer capable of building AI-powered applications for rea
 | Portfolio-WebApp | Web portfolio cá nhân | React, Tailwind, Node.js | [Link](https://github.com/NGUYEN-HOANG-HUY/student-management-ai.git) |
 | AI Chatbot | Chatbot sử dụng NLP | Python, Flask, TensorFlow | [Link](#) |
 | E-Commerce App | App bán hàng online | React, Redux, Firebase | [Link](#) |
-| E-Commerce App | App bán hàng online | React, Redux, Firebase | [Link](#) |
 
 ## 🚀 Featured Projects
 
