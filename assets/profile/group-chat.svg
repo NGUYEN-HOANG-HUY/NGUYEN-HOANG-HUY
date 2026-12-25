@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="184" viewBox="0 0 560 184" role="img" aria-label="Group Chat">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#14243D"/><stop offset="1" stop-color="#0B1526"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#B5C8E8" stroke-opacity=".075"/></pattern></defs>
+<rect x="1" y="1" width="558" height="182" rx="15" fill="url(#bg)" stroke="#B78C53" stroke-opacity=".75" stroke-width="2"/><rect x="2" y="2" width="556" height="180" rx="14" fill="url(#grid)"/><rect x="24" y="31" width="37" height="3" rx="1.5" fill="#DDB879"/>
+<text x="24" y="57" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#DDB879" letter-spacing="1.4">NETWORK PROGRAMMING</text>
+<text x="23" y="100" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#F7F4EB">Group Chat</text>
+<text x="24" y="133" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#BBCDE7">TCP sockets • Java • SQLite</text>
+<g transform="translate(475 92)"><circle r="67" fill="#0B1526" stroke="#DDB879" stroke-opacity=".28" stroke-width="1.5"/><path d="M-50-29Q-50-43-37-43H23Q36-43 36-29V3Q36 16 23 16H-18L-42 34V16Q-50 16-50 4Z" fill="#172B45" stroke="#DDB879" stroke-width="3"/><path d="M-1 24Q5 37 18 37H35L50 48V37Q59 36 59 26V1Q59-8 49-8H43" stroke="#DDB879" stroke-width="3" fill="none" stroke-linejoin="round"/><g fill="#DDB879"><circle cx="-29" cy="-13" r="4"/><circle cx="-9" cy="-13" r="4"/><circle cx="11" cy="-13" r="4"/></g></g>
+</svg>

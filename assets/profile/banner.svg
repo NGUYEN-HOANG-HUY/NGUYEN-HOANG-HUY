@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="330" viewBox="0 0 1120 330" role="img" aria-labelledby="title desc">
+<title id="title">Nguyễn Hoàng Huy — Software Engineering, Full-Stack and AI</title>
+<desc id="desc">Navy and bronze engineering portfolio banner with abstract network lines and monogram.</desc>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#101D35"/><stop offset="1" stop-color="#08111F"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F2D69D"/><stop offset="1" stop-color="#B88646"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#B5C8E8" stroke-opacity=".065"/></pattern></defs>
+<rect x="2" y="2" width="1116" height="326" rx="23" fill="url(#bg)" stroke="#B88646" stroke-opacity=".65" stroke-width="2"/><rect x="3" y="3" width="1114" height="324" rx="22" fill="url(#grid)"/>
+<path d="M0 28H1120" stroke="#D9B579" stroke-width="2" stroke-opacity=".65"/><path d="M54 56H109M54 56V111M1066 56H1011M1066 56V111M54 274H109M54 274V219M1066 274H1011M1066 274V219" fill="none" stroke="#D9B579" stroke-opacity=".42" stroke-width="2"/>
+<g fill="#E2BE80" font-family="Arial, Helvetica, sans-serif"><text x="80" y="85" font-size="20" font-weight="700" letter-spacing="3">ENGINEERING PORTFOLIO</text><rect x="80" y="104" width="83" height="4" rx="2" fill="url(#gold)"/></g>
+<text x="78" y="168" font-family="Arial, Helvetica, sans-serif" font-size="57" font-weight="700" fill="#F7F4EB">Nguyễn Hoàng Huy</text>
+<text x="80" y="213" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="500" fill="#C5D6EC">Software Engineering · Full-Stack · AI &amp; EdTech</text>
+<text x="80" y="260" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#E2BE80">Learn deeply. Build responsibly. Serve people.</text>
+<g transform="translate(917 165)" stroke="url(#gold)" fill="none"><circle r="106" stroke-opacity=".30"/><circle r="91" stroke-width="1.7" stroke-dasharray="3 8"/><circle r="77" stroke-width="2.8"/><path d="M0-106V-77M106 0H77M0 106V77M-106 0H-77M75-75L55-55M75 75L55 55M-75 75L-55 55M-75-75L-55-55" stroke-width="2"/><path d="M-36 -38V38M36 -38V38M-36 0H36" stroke-width="8" stroke-linecap="round"/><circle cx="0" cy="-106" r="4" fill="#E9C88E"/><circle cx="106" cy="0" r="4" fill="#E9C88E"/><circle cx="0" cy="106" r="4" fill="#E9C88E"/><circle cx="-106" cy="0" r="4" fill="#E9C88E"/></g>
+</svg>
