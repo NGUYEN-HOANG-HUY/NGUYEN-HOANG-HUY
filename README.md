@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  HUTECH University | Vietnam 🇻🇳<br>
+  University | Vietnam 🇻🇳<br>
   Building reliable software and learning how AI can serve people.
 </p>
 
