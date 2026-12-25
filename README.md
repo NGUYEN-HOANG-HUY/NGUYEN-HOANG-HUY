@@ -95,9 +95,10 @@ I want to build technology that improves human life, especially in education, he
 > Thân Vững – Tâm An – Đạo Đúng  
 > Tri Rộng – Trí Sáng – Đồng Tâm – Hợp Lực – Phát Triển
 
-**Chất lượng · Kỷ luật · Sáng tạo · Nhân ái · Minh bạch**
+**CHẤT LƯỢNG · KỶ LUẬT · SÁNG TẠO · NHÂN ÁI · MINH **
 
-<sub>Giữ trọn đời sống để không đánh mất chính mình. Phụng sự Tổ quốc bằng trí tuệ và lòng nhân ái.</sub>
+<sub>Giữ trọn đời sống để không đánh mất chính mình.
+Phụng sự Tổ quốc bằng trí tuệ và lòng nhân ái.</sub>
 
 ## Connect
 
