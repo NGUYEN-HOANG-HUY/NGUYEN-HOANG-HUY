@@ -64,16 +64,6 @@ I learn by building, testing, documenting, and improving real projects. I'm part
 
 These are learning, research, or development projects, not claims of production deployment.
 
-## Engineering Contributions
-
-In the **Group Chat** team project, the following pull requests have been merged:
-
-- [HH01 · SQLite persistence](https://github.com/TThuw/26-27-HK1B-T5-CA34-23DTHE2_NHOM04/pull/29) — persistent room and message history, database tests.
-- [HH02 · Chat UI](https://github.com/TThuw/26-27-HK1B-T5-CA34-23DTHE2_NHOM04/pull/37) — Swing interface and client integration.
-- [HH03 · History and restart](https://github.com/TThuw/26-27-HK1B-T5-CA34-23DTHE2_NHOM04/pull/39) — message ordering, duplicate filtering, TCP integration and SQLite restart verification.
-
-**Verification highlight:** [HH03](https://github.com/TThuw/26-27-HK1B-T5-CA34-23DTHE2_NHOM04/pull/39) documents 49/49 Maven tests in NetBeans, including real localhost TCP and SQLite restart checks. These results apply to the tested revision, not a production deployment.
-
 ## Technical Toolkit
 
 ### Languages
@@ -128,14 +118,6 @@ Requirements · Code review · Automated tests · Reproducible evidence
 3. Build incrementally and test with reproducible evidence.
 4. Review, document, and improve without sacrificing safety.
 
-## Vision & Values
-
-I want to build technology that improves human life, especially in education, healthcare, and responsible artificial intelligence.
-
-> Thân Vững – Tâm An – Đạo Đúng  
-> Tri Rộng – Trí Sáng – Đồng Tâm – Hợp Lực – Phát Triển
-
-**CHẤT LƯỢNG · KỶ LUẬT · SÁNG TẠO · NHÂN ÁI · MINH **
 
 <sub>Giữ trọn đời sống để không đánh mất chính mình.
 Phụng sự Tổ quốc bằng trí tuệ và lòng nhân ái.</sub>
